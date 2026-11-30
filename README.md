@@ -2,28 +2,26 @@
 
 # Richard Bui Hiung
 
-**Game & AI Programmer** · Founder of Redacted Interactive · Jakarta, Indonesia
+**Game & AI Programmer** · Jakarta, Indonesia
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Gameplay+systems+%26+game+AI;Autonomous+AI+for+Arma+Reforger;Unity+%C2%B7+Unreal+%C2%B7+Enfusion" alt="Gameplay systems and game AI" />
 
 [![Email](https://img.shields.io/badge/Email-richard.bhiung%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:richard.bhiung@gmail.com)
 [![Arma Workshop](https://img.shields.io/badge/Arma_Workshop-DCO__AI_Reforger-6B7F3A?style=flat-square)](https://reforger.armaplatform.com/workshop/5EDAAE0D3CC60D6B-DCO_AIReforger)
 [![Steam](https://img.shields.io/badge/Steam-Echoes_Beneath-1B2838?style=flat-square&logo=steam&logoColor=white)](https://store.steampowered.com/app/3334600)
-[![itch.io](https://img.shields.io/badge/itch.io-Redacted_Interactive-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://redacted-interactive.itch.io/echoes-beneathz)
-
 </div>
 
 ---
 
 ### About
 
-I build gameplay systems and game AI. I founded **Redacted Interactive**, a 15-person indie studio, and I'm the sole scripter of **DCO_AI Reforger**, an AI overhaul for Arma Reforger. I'm also finishing a Computer Science degree (Game Application and Technology) at BINUS University, with thesis research on **self-improving, personalized AI in video games**.
+I build gameplay systems and game AI. I'm the sole scripter of **DCO_AI Reforger**, an AI overhaul for Arma Reforger, and I lead programming on ***Echoes Beneath***, an indie psychological horror game. I'm also finishing a Computer Science degree (Game Application and Technology) at BINUS University, with thesis research on **self-improving, personalized AI in video games**.
 
 <div align="center">
 
-| **4+ years** | **46,900+** | **94%** | **15** |
-| :---: | :---: | :---: | :---: |
-| in the game industry | DCO_AI downloads | Workshop rating | people at Redacted Interactive |
+| **4+ years** | **46,900+** | **94%** |
+| :---: | :---: | :---: |
+| in the game industry | DCO_AI downloads | Workshop rating |
 
 </div>
 
@@ -45,8 +43,7 @@ I build gameplay systems and game AI. I founded **Redacted Interactive**, a 15-p
       <h4>Echoes Beneath</h4>
       <sub><b>Founder & Programmer</b> · 2023 – Present · Unity, C#</sub>
       <p>A first-person psychological horror game where your voice matters for your character's survival. I built the core foundation and the AI systems.</p>
-      <a href="https://store.steampowered.com/app/3334600">Steam</a> ·
-      <a href="https://redacted-interactive.itch.io/echoes-beneathz">itch.io demo</a>
+      <a href="https://store.steampowered.com/app/3334600">Steam</a>
     </td>
   </tr>
   <tr>
@@ -54,13 +51,13 @@ I build gameplay systems and game AI. I founded **Redacted Interactive**, a 15-p
       <h4>Fall of Bali</h4>
       <sub><b>Junior Game Programmer, Sengkala</b> · 2022 – 2024 · Unity, C#</sub>
       <p>A historical RTS set in 19th-century Bali. I worked on gameplay systems and bug fixing.</p>
-      <a href="https://store.steampowered.com/app/2297110">Steam demo</a> ·
-      <a href="https://gitlab.com/Sengkala_Dev/fall-of-bali">GitLab</a>
+      <a href="https://store.steampowered.com/app/2297110">Steam demo</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Temukung: Cultivation of Drylands</h4>
+      <h4>Temukung: Cultivation in Drylands</h4>
       <sub><b>Junior Game Programmer, Sengkala</b> · 2022 – 2024 · Unity, C#</sub>
       <p>I built gameplay systems and the user interface, and fixed bugs across the project.</p>
+      <a href="https://store.steampowered.com/app/2892820/TemukungCultivation_in_Drylands/">Steam</a>
     </td>
   </tr>
 </table>
@@ -72,7 +69,7 @@ I build gameplay systems and game AI. I founded **Redacted Interactive**, a 15-p
 | Period | Role | Where |
 | --- | --- | --- |
 | 2024 – Present | Creator & Sole Scripter | DCO_AI Reforger (Arma Reforger mod) |
-| 2023 – Present | Founder & Programmer | Redacted Interactive |
+| 2023 – Present | Founder & Programmer | Echoes Beneath (indie game) |
 | 2022 – 2024 | Junior Game Programmer | Sengkala, Tangerang |
 
 ---
